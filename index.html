@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background: linear-gradient(
+          to left,
+          rgba(222, 203, 211, 0.995),
+          rgb(240, 151, 194)
+        );
+      }
+
+      .container {
+        background-color: white;
+        width: 600px;
+        max-width: 1200px;
+        min-width: 360;
+        height: 810px;
+        margin: 50px auto;
+        padding-top: 20px;
+        border-radius: 30px;
+      }
+
+      #welcome {
+        margin: 10px auto;
+        margin-bottom: 30px;
+        text-align: center;
+        text-transform: capitalize;
+        background-color: pink;
+        width: 300px;
+        padding: 5px;
+        color: rgb(250, 64, 95);
+        border: 2px solid rgb(250, 64, 95);
+        border-radius: 20px;
+      }
+
+      .saylani {
+        text-transform: capitalize;
+        font-size: 30px;
+        background-color: aliceblue;
+        border: 2px solid rgb(80, 193, 237);
+        border-radius: 20px;
+        width: 550px;
+        margin: 10px auto;
+        text-align: center;
+      }
+
+      h1 + p {
+        color: green;
+      }
+      /* .box { 
+        width: 500px;
+        height: 100px;
+        border: 1.5px solid purple;
+        margin: 10px 0px 0px 150px;
+        background-color: rgb(248, 205, 212);
+        border-radius: 20px;
+        position: absolute;
+      }
+
+      .circle {
+        width: 80px;
+        height: 80px;
+        background-color: hotpink;
+        margin-left: 10px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+
+        border-radius: 50%;
+        color: white;
+        font-size: 45px;
+        text-align: center;
+        line-height: 70px;
+        position: absolute;
+        left: -5px;
+        top: 0px;
+       
+        border: 5px solid white;
+      }
+
+      .profile {
+        margin-left: 35px;
+        color: purple;
+      }
+
+      .profile h2 {
+        padding: 8px;
+        margin: 4px 70px;
+      }
+
+      .profile p {
+        text-indent: 70px;
+        margin-top: 0px;
+        margin-bottom: 20px;
+        padding: 8px;
+      } */
+       .box{
+        background-color:rgb(248, 205, 212); 
+         width: 550px;
+        height: 100px;
+        border-radius: 20px;
+        margin: 20px auto;
+        padding-top: 10px;
+        border: 1.5px solid purple;
+       }
+       .circle{
+        width: 80px;
+        height: 80px;
+         background: linear-gradient(
+          to bottom,
+          rgba(232, 129, 209, 0.995),
+          rgb(243, 155, 197)
+        );
+        border-radius: 50px;
+        text-align: center;
+        line-height: 80px;
+        border: 5px solid white;
+        color:  rgb(255, 255, 255);
+        margin-left: 10px;
+        font-size: 40px;
+        font-weight: bolder;
+        
+       }
+       .profile{
+        position: relative;
+        top: -90px;
+        left: 97px;
+        /* position: absolute;
+        top: -10px;
+        left: 90px; */
+        color: rgb(111, 3, 111);
+       }
+       .profile h2{
+        margin: 15px;
+        margin-bottom: 5px;
+        font-size: 30px;
+       }
+       .profile p{
+        margin: 10px;
+        
+        font-size: 17px;
+       }
+       .student{
+        width: 200px;
+        height: 110px;
+        border: 1.5px solid rgb(178, 156, 178);
+        text-align: center;
+        margin: 20px 0px 0px 60.33px ;
+        border-radius: 10px;
+        display: inline-block;
+       }
+       .student p{
+        margin: 7px;
+        font-size: 20px;
+        font-weight: bold;
+       }
+      #stdnt{
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 17px;
+        color: rgb(199, 148, 199);
+        padding: 5px;
+       }
+       #stdnt-name{
+        color: purple;
+        letter-spacing: 1px;
+       }
+       .course{
+        width: 200px;
+        height: 110px;
+        border: 1.5px solid rgb(178, 156, 178);
+        text-align: center;
+        margin: 20px 0px 0px 60.33px ;
+        border-radius: 10px;
+        display: inline-block;
+       }
+       .course p{
+        margin: 7px;
+        font-size: 20px;
+        font-weight: bold;
+       }
+       #course-name{
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 17px;
+        color: rgb(199, 148, 199);
+        padding: 5px;
+       }
+       #web{
+        color: purple;
+        letter-spacing: 1px;
+       }
+       .location{
+        width: 200px;
+        height: 110px;
+        border: 1.5px solid rgb(178, 156, 178);
+        text-align: center;
+        margin: 20px 0px 0px 60.33px ;
+        border-radius: 10px;
+        display: inline-block;
+       }
+      .location p{
+         margin: 7px;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      #campus{
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 17px;
+        color: rgb(199, 148, 199);
+        padding: 5px;
+      }
+      #city{
+        color: purple;
+        letter-spacing: 1px;
+      }
+      .status{
+        width: 200px;
+        height: 110px;
+        border: 1.5px solid rgb(178, 156, 178);
+        text-align: center;
+        margin: 20px 0px 0px 60.33px ;
+        border-radius: 10px;
+        display: inline-block;
+      }
+      .status p{
+         margin: 7px;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      #active{
+           text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 17px;
+        color: rgb(199, 148, 199);
+        padding: 5px;
+      }
+      #active-student{
+         color: purple;
+        letter-spacing: 1px;
+      }
+      footer p{
+       
+        background-color: rgb(241, 241, 193);
+        height: 25px;
+        width: 500px;
+        margin: 20px auto ;
+        padding-top: 6px;
+        padding-left: 50px;
+        border:2px dashed orange ;
+        border-radius: 10px;
+      }
+      span{
+        color: rgb(230, 29, 29);
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2 id="welcome">✨Welcome to saylani</h2>
+      <div class="saylani">
+        <h1>sayalani</h1>
+        <p>Education . skills . success</p>
+      </div>
+      <div class="box">
+        <div class="circle">SN</div>
+        <div class="profile">
+          <h2 id="sk">Sidra Noor</h2>
+          <p>A dedicated student with a passion for web development.</p>
+        </div>
+      </div>
+      <div class="student">
+        <p>👩‍🎓</p>
+        <p id="stdnt">student</p>
+        <p id="stdnt-name">Sidra Noor</p>
+      </div>
+      <div class="course">
+        <p>💻</p>
+        <p id="course-name">Course</p>
+        <p id="web">Web Development</p>
+      </div>
+      <div class="location">
+        <p>📍</p>
+        <p id="campus">campus</p>
+        <p id="city">Peshawar</p>
+      </div>
+      <div class="status">
+        <p>🌟</p>
+        <p id="active">status</p>
+        <p id="active-student">Active Student</p>
+      </div>
+      <footer>
+        <p>Keep learning, keep growing, and always believe in yourself <span>♥</span></p>
+      </footer>
+    </div>
+  </body>
+</html>
